@@ -20,7 +20,7 @@
 <!-- ====================================================================== -->
 
 <div align="center">
-  <a href="https://bhargavaa.vercel.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhargavaa1/" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/bhargava562" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/Bhargava2525/" target="_blank"><img src="./assets/buttons/leetcode.svg" height="88" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:bhargavaanand2006@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/Bhargava3196511" target="_blank"><img src="./assets/buttons/x.svg" height="88" alt="X" /></a>
+  <a href="https://bhargava-a.bhargavaanand2006.workers.dev/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhargavaa1/" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/bhargava562" target="_blank"><img src="./assets/buttons/github.svg" height="88" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/Bhargava2525/" target="_blank"><img src="./assets/buttons/leetcode.svg" height="88" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:bhargavaanand2006@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/Bhargava3196511" target="_blank"><img src="./assets/buttons/x.svg" height="88" alt="X" /></a>
 </div>
 
 <p align="center">
@@ -449,7 +449,7 @@ principle : Ship the boring 80%, own the hard 20%
 <br/>
 
 <div align="center">
-  <a href="mailto:bhargavaanand2006@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhargavaa1/" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://bhargavaa.vercel.app/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/Bhargava3196511" target="_blank"><img src="./assets/buttons/x.svg" height="88" alt="X" /></a>
+  <a href="mailto:bhargavaanand2006@gmail.com" target="_blank"><img src="./assets/buttons/gmail.svg" height="88" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhargavaa1/" target="_blank"><img src="./assets/buttons/linkedin.svg" height="88" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://bhargava-a.bhargavaanand2006.workers.dev/" target="_blank"><img src="./assets/buttons/portfolio.svg" height="88" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/Bhargava3196511" target="_blank"><img src="./assets/buttons/x.svg" height="88" alt="X" /></a>
 </div>
 
 <br/>
